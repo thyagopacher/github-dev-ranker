@@ -1,0 +1,5 @@
+{
+  "name": "GitHub Dev Ranker",
+  "description": "Evaluate developer seniority and skill distribution based on GitHub repository analysis using AI.",
+  "requestFramePermissions": []
+}
